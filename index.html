@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Портфолио Кристины — веб-разработчика. Адаптивные сайты, JavaScript, API, Telegram-боты и интерфейсы."
+    >
+
+    <meta
+        name="keywords"
+        content="веб-разработчик, frontend, JavaScript, Python, MySQL, HTML, CSS, API, Git, Telegram Bot API, Figma"
+    >
+
+    <meta name="author" content="Кристина">
+
+    <title>Кристина | Веб-разработчик</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <a
+            href="#home"
+            class="logo"
+            aria-label="На главную"
+        >
+            КРИСТИНА
+        </a>
+
+        <nav
+            class="nav"
+            id="main-nav"
+            aria-label="Основная навигация"
+        >
+
+            <a href="#projects">
+                ПРОЕКТЫ
+            </a>
+
+            <a href="#services">
+                ЧТО Я ДЕЛАЮ
+            </a>
+
+            <a href="#skills">
+                СТЕК
+            </a>
+
+            <a href="#about">
+                ОБО МНЕ
+            </a>
+
+            <a href="#contact">
+                КОНТАКТЫ
+            </a>
+
+        </nav>
+
+        <!-- Для мобильной версии -->
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="main-nav"
+        >
+
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- ========================================
+             HERO
+        ========================================= -->
+
+        <section class="hero hero-scene" id="home">
+
+            <div class="hero-word hero-word-web" aria-hidden="true">
+                WEB
+            </div>
+
+            <div class="hero-word hero-word-developer" aria-hidden="true">
+                DEVELOPER
+            </div>
+
+            <div class="hero-person">
+                <img
+                    src="assets/images/kristina.png"
+                    alt="Кристина — веб-разработчик"
+                    class="hero-person-image"
+                >
+            </div>
+
+            <div class="hero-note hero-note-role">
+                <span class="hero-note-label">СПЕЦИАЛИЗАЦИЯ</span>
+                <span class="hero-note-value">ВЕБ-РАЗРАБОТКА</span>
+            </div>
+
+            <div class="hero-note hero-note-process">
+                <span class="hero-note-label">ПОДХОД</span>
+                <span class="hero-note-value">ИНТЕРФЕЙС → КОД → ЗАПУСК</span>
+            </div>
+
+            <div class="hero-note hero-note-stack">
+                <span class="hero-note-label">СТЕК</span>
+                <span class="hero-note-value">HTML · CSS · JAVASCRIPT</span>
+                <span class="hero-note-value">PYTHON · MYSQL · API · GIT · FIGMA</span>
+            </div>
+
+            <div class="hero-note hero-note-focus">
+                <span class="hero-note-label">ФОКУС</span>
+                <span class="hero-note-value">САЙТЫ · ВЕБ-СЕРВИСЫ · ИНТЕГРАЦИИ</span>
+            </div>
+
+            <div class="hero-note hero-note-design">
+                <span class="hero-note-label">БЭКГРАУНД</span>
+                <span class="hero-note-value">ДИЗАЙН ИНТЕРФЕЙСОВ</span>
+            </div>
+
+            <div class="hero-status" aria-hidden="true">
+                <span class="hero-status-dot"></span>
+                <span>AVAILABLE / 2026</span>
+            </div>
+
+            <a href="#projects" class="hero-project-link">
+                СМОТРЕТЬ ПРОЕКТЫ
+                <span aria-hidden="true">↘</span>
+            </a>
+
+            <div class="hero-guides" aria-hidden="true">
+                <span class="hero-guide hero-guide-1"></span>
+                <span class="hero-guide hero-guide-2"></span>
+                <span class="hero-guide hero-guide-3"></span>
+                <span class="hero-guide hero-guide-4"></span>
+            </div>
+
+        </section>
+
+        <!-- ========================================
+             PROJECTS
+        ========================================= -->
+
+        <section
+            class="projects"
+            id="projects"
+        >
+
+            <header class="section-header">
+
+                <p class="section-label">
+                    ИЗБРАННЫЕ РАБОТЫ
+                </p>
+
+                <h2 class="section-title">
+                    ПРОЕКТЫ
+                </h2>
+
+            </header>
+
+            <!-- ====================================
+                 PROJECT 01
+                 TELEGRAM BOT
+            ===================================== -->
+
+            <article class="project project-bot">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <div class="project-preview">
+
+                    <img
+                        src="assets/images/telegram-bot.png"
+                        alt="ИИ-ассистент преподавателя в Telegram"
+                        class="project-image"
+                    >
+
+                    <span class="project-label">
+                        ИИ × TELEGRAM
+                    </span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        РАЗРАБОТКА БОТА
+                    </p>
+
+                    <h3 class="project-title">
+                        ИИ-ассистент преподавателя
+                    </h3>
+
+                    <div class="project-case">
+                        <div class="project-case-item">
+                            <span class="project-case-label">ЗАДАЧА</span>
+                            <p>Сократить время преподавателя на повторяющиеся вопросы и сделать получение информации для пользователей быстрее.</p>
+                        </div>
+                        <div class="project-case-item">
+                            <span class="project-case-label">РЕШЕНИЕ</span>
+                            <p>Telegram-бот принимает вопросы и использует подключённый ИИ для формирования ответов — часть типовой коммуникации не требует постоянного участия преподавателя.</p>
+                        </div>
+                    </div>
+
+                    <ul class="project-stack">
+
+                        <li>JavaScript</li>
+
+                        <li>Telegram Bot API</li>
+
+                        <li>AI API</li>
+
+                        <li>Git</li>
+
+                    </ul>
+
+                    <div class="project-meta">
+
+                        <span class="project-meta-label">
+                            МОЯ РОЛЬ
+                        </span>
+
+                        <span class="project-meta-value">
+                            Разработка · Логика · Интеграция ИИ
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- ====================================
+                 PROJECT 02
+                 LANDING
+            ===================================== -->
+
+            <article class="project project-landing">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <div class="project-preview">
+
+                    <img
+                        src="assets/images/massage-landing.png"
+                        alt="Лендинг для частного массажиста"
+                        class="project-image"
+                    >
+
+                    <span class="project-label">
+                        HTML · CSS · JAVASCRIPT
+                    </span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        РАЗРАБОТКА ЛЕНДИНГА
+                    </p>
+
+                    <h3 class="project-title">
+                        Сайт для частного массажиста
+                    </h3>
+
+
+                    <div class="project-case">
+                        <div class="project-case-item">
+                            <span class="project-case-label">ЗАДАЧА</span>
+                            <p>Понятно представить услуги массажиста и провести потенциального клиента от знакомства со специалистом к записи.</p>
+                        </div>
+                        <div class="project-case-item">
+                            <span class="project-case-label">РЕШЕНИЕ</span>
+                            <p>Собрала последовательный лендинг с услугами, преимуществами и точками записи. Адаптировала страницы под разные устройства и добавила интерактив на JavaScript.</p>
+                        </div>
+                    </div>
+
+                    <ul class="project-stack">
+
+                        <li>Figma</li>
+
+                        <li>HTML5</li>
+
+                        <li>CSS3</li>
+
+                        <li>JavaScript</li>
+
+                        <li>Адаптивная верстка</li>
+
+                    </ul>
+
+                    <div class="project-meta">
+
+                        <span class="project-meta-label">
+                            МОЯ РОЛЬ
+                        </span>
+
+                        <span class="project-meta-value">
+                            Дизайн · Верстка · Адаптация · JavaScript
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+            <!-- ====================================
+                 PROJECT 03
+                 ADMIN INTERFACE
+            ===================================== -->
+
+            <article class="project project-multipage">
+
+                <div class="project-number">
+                    03
+                </div>
+
+                <div class="project-preview">
+
+                    <img
+                        src="assets/images/admin-dashboard.png"
+                        alt="Интерфейс панели управления"
+                        class="project-image"
+                    >
+
+                    <span class="project-label">
+                        PYTHON · MYSQL · JAVASCRIPT
+                    </span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        ВЕБ-СЕРВИС · ПАНЕЛЬ УПРАВЛЕНИЯ
+                    </p>
+
+                    <h3 class="project-title">
+                        Система управления сайтом
+                    </h3>
+
+                    <div class="project-case">
+                        <div class="project-case-item">
+                            <span class="project-case-label">ЗАДАЧА</span>
+                            <p>Организовать работу с данными и управлением сайтом через отдельный понятный интерфейс.</p>
+                        </div>
+                        <div class="project-case-item">
+                            <span class="project-case-label">РЕШЕНИЕ</span>
+                            <p>Собрала панель управления, подключила MySQL и настроила взаимодействие с серверной частью на Python. Интерфейс и пользовательские действия реализовала на HTML, CSS и JavaScript.</p>
+                        </div>
+                    </div>
+
+                    <ul class="project-stack">
+                        <li>Python</li>
+                        <li>MySQL</li>
+                        <li>JavaScript</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+
+                    <div class="project-meta">
+                        <span class="project-meta-label">
+                            МОЯ РОЛЬ
+                        </span>
+                        <span class="project-meta-value">
+                            Интерфейс · Сервер · База данных · JavaScript
+                        </span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ====================================
+                 PROJECT 04
+                 THIS WEBSITE
+            ===================================== -->
+
+            <article class="project project-portfolio">
+
+                <div class="project-number">
+                    04
+                </div>
+
+                <div class="project-portfolio-intro">
+
+                    <p class="project-type">
+                        АВТОРСКАЯ РАЗРАБОТКА
+                    </p>
+
+                    <p class="project-eyebrow">
+                        ЭТОТ САЙТ — ТОЖЕ ПРОЕКТ
+                    </p>
+
+                </div>
+
+                <div class="project-content">
+
+                    <h3 class="project-title">
+                        Этот сайт
+                    </h3>
+
+                    <div class="project-case">
+                        <div class="project-case-item">
+                            <span class="project-case-label">ЗАДАЧА</span>
+                            <p>Показать работодателю или клиенту не только готовые работы, но и уровень моей разработки непосредственно в самом портфолио.</p>
+                        </div>
+                        <div class="project-case-item">
+                            <span class="project-case-label">РЕШЕНИЕ</span>
+                            <p>Собрала сайт без конструктора: собственная структура, адаптивная верстка и интерактив на JavaScript. Поэтому само портфолио тоже работает как демонстрация навыков.</p>
+                        </div>
+                    </div>
+
+                    <ul class="project-stack">
+
+                        <li>HTML</li>
+
+                        <li>CSS</li>
+
+                        <li>JavaScript</li>
+
+                        <li>Адаптивная верстка</li>
+
+                        <li>Git</li>
+
+                    </ul>
+
+                    <div class="project-meta">
+
+                        <span class="project-meta-label">
+                            МОЯ РОЛЬ
+                        </span>
+
+                        <span class="project-meta-value">
+                            Концепция · Дизайн · Frontend-разработка
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+        <article class="project project-travel">  
+            <div class="project-number"> 05 </div>  
+            <div class="project-preview">  
+                <img src="assets/images/web-service.png" alt="Веб-сервис для подбора туров" class="project-image" >  
+                <span class="project-label"> WEB SERVICE / UI </span> </div> <div class="project-content">  
+                    <p class="project-type"> ИНТЕРАКТИВНЫЙ ВЕБ-СЕРВИС </p>
+                      <h3 class="project-title">ВЕБ-СЕРВИС</h3> <div class="project-case"> <div class="project-case-item"> <span class="project-case-label"> ЗАДАЧА </span> <p> Упростить поиск тура и помочь пользователю быстрее подобрать подходящий вариант по заданным параметрам. </p> </div> <div class="project-case-item"> <span class="project-case-label"> РЕШЕНИЕ </span> <p> Реализовала интерактивный интерфейс, в котором пользователь задаёт параметры поездки и получает подходящие варианты без необходимости просматривать всё предложение вручную. </p> </div> </div> <ul class="project-stack"> <li>HTML5</li> <li>CSS3</li> <li>JavaScript</li> <li>Адаптив</li> </ul> <div class="project-meta"> <span class="project-meta-label"> МОЯ РОЛЬ </span> <span class="project-meta-value"> Интерфейс · Верстка · JavaScript </span> </div> </div> </article> 
+
+
+
+        <!-- ========================================
+             SERVICES
+        ========================================= -->
+
+        <section
+            class="services"
+            id="services"
+        >
+
+            <header class="section-header">
+
+                <p class="section-label">
+                    ЧТО Я ДЕЛАЮ
+                </p>
+
+                <h2 class="section-title">
+                    ЧТО Я УМЕЮ
+                </h2>
+
+            </header>
+
+            <div class="services-list">
+
+                <article class="service">
+
+                    <span class="service-number">
+                        01
+                    </span>
+
+                    <h3>
+                        ВЕРСТАЮ
+                    </h3>
+
+                    <p>
+                        Переношу макеты в адаптивные страницы,
+                        которые корректно работают на компьютере,
+                        планшете и телефоне.
+                    </p>
+
+                </article>
+
+                <article class="service">
+
+
+<span class="service-number">
+                        02
+                    </span>
+
+                    <h3>
+                        ДОБАВЛЯЮ ЛОГИКУ
+                    </h3>
+
+                    <p>
+                        Реализую интерактив на JavaScript:
+                        формы, состояния интерфейса, динамический
+                        контент и работу с API.
+                    </p>
+
+                </article>
+
+                <article class="service">
+
+                    <span class="service-number">
+                        03
+                    </span>
+
+                    <h3>
+                        ПРОЕКТИРУЮ
+                    </h3>
+
+                    <p>
+                        Продумываю структуру и интерфейс так,
+                        чтобы пользователю было понятно, куда нажать
+                        и как выполнить нужное действие.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================
+             TECH STACK
+        ========================================= -->
+
+        <section
+            class="skills"
+            id="skills"
+        >
+
+            <header class="section-header">
+
+                <p class="section-label">
+                    ТЕХНОЛОГИИ
+                </p>
+
+                <h2 class="section-title">
+                    ЧЕМ Я СТРОЮ
+                </h2>
+
+            </header>
+
+            <div class="skills-list">
+
+                <button class="skill" type="button" data-skill="html">
+                    HTML5
+                </button>
+
+                <button class="skill" type="button" data-skill="css">
+                    CSS3
+                </button>
+
+                <button class="skill active" type="button" data-skill="javascript">
+                    JAVASCRIPT
+                </button>
+
+                <button class="skill" type="button" data-skill="python">
+                    PYTHON
+                </button>
+
+                <button class="skill" type="button" data-skill="mysql">
+                    MYSQL
+                </button>
+
+                <button class="skill" type="button" data-skill="api">
+                    API
+                </button>
+
+                <button class="skill" type="button" data-skill="git">
+                    GIT
+                </button>
+
+                <button class="skill" type="button" data-skill="figma">
+                    FIGMA
+                </button>
+
+            </div>
+
+            <div class="skill-details">
+
+                <p class="skill-details-label">
+                    ВЫБЕРИТЕ ТЕХНОЛОГИЮ
+                </p>
+
+                <h3 class="skill-details-title">
+                    JAVASCRIPT
+                </h3>
+
+                <p class="skill-details-description">
+                    Интерактивные интерфейсы,
+                    работа с DOM,
+                    событиями и API.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================
+             ABOUT
+        ========================================= -->
+
+        <section
+            class="about"
+            id="about"
+        >
+
+            <!-- Кодовая анимация -->
+            <div
+                class="about-visual"
+                aria-hidden="true"
+            >
+
+                <div class="code-orbit">
+
+                    <!-- Декоративные линии -->
+                    <span class="code-line code-line-1"></span>
+                    <span class="code-line code-line-2"></span>
+                    <span class="code-line code-line-3"></span>
+
+                    <!-- Орбиты -->
+                    <div class="orbit orbit-1">
+                        <span class="orbit-item">
+                            HTML
+                        </span>
+                    </div>
+
+                    <div class="orbit orbit-2">
+                        <span class="orbit-item">
+                            CSS
+                        </span>
+                    </div>
+
+                    <div class="orbit orbit-3">
+                        <span class="orbit-item">
+                            JS
+                        </span>
+                    </div>
+
+                    <div class="orbit orbit-4">
+                        <span class="orbit-item">
+                            API
+                        </span>
+                    </div>
+
+                    <!-- Центральное ядро -->
+                    <div class="code-core">
+
+                        <span class="code-core-symbol">
+                            &lt;/&gt;
+                        </span>
+
+                        <span class="code-core-text">
+                            WEB
+                        </span>
+
+                    </div>
+
+                    <!-- Декоративные точки -->
+                    <span class="code-point code-point-1"></span>
+                    <span class="code-point code-point-2"></span>
+                    <span class="code-point code-point-3"></span>
+                    <span class="code-point code-point-4"></span>
+
+                </div>
+
+            </div>
+
+            <!-- Текст -->
+            <div class="about-content">
+
+                <p class="section-label">
+                    ОБО МНЕ
+                </p>
+
+                <h2 class="about-title">
+                    ВЕБ-РАЗРАБОТЧИК
+                    <span>С ОПЫТОМ В ДИЗАЙНЕ</span>
+                </h2>
+
+                <div class="about-description">
+                    <p class="about-text">
+                        Верстаю адаптивные сайты, реализую пользовательскую логику на JavaScript, работаю с API, Python, MySQL и серверной частью.
+                    </p>
+                    <p class="about-text">
+                        Опыт в веб-дизайне помогает точно переносить макеты в код, понимать структуру интерфейса и самостоятельно работать с его визуальной частью.
+                    </p>
+                </div>
+
+                <div class="about-facts">
+
+                    <div class="about-fact">
+
+                        <span class="about-fact-number">
+                            01
+                        </span>
+
+                        <span class="about-fact-text">
+                            АДАПТИВНАЯ ВЕРСТКА
+                        </span>
+
+                    </div>
+
+                    <div class="about-fact">
+
+                        <span class="about-fact-number">
+                            02
+                        </span>
+
+                        <span class="about-fact-text">
+                            JAVASCRIPT · PYTHON · MYSQL
+                        </span>
+
+                    </div>
+
+                    <div class="about-fact">
+
+                        <span class="about-fact-number">
+                            03
+                        </span>
+
+                        <span class="about-fact-text">
+                            FIGMA И ИНТЕРФЕЙСЫ
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CONTACT
+        ========================================= -->
+
+      <section class="contact" id="contact">
+
+    <p class="section-label">
+        КОНТАКТЫ
+    </p>
+
+    <h2 class="contact-title">
+        ОТКРЫТА К РАБОТЕ
+        И НОВЫМ ПРОЕКТАМ.
+    </h2>
+
+    <p class="contact-description">
+        Рассматриваю предложения о работе,
+        коммерческие проекты и задачи по веб-разработке.
+    </p>
+
+    <div class="contact-card">
+
+        <div class="contact-card-left">
+
+            <span class="contact-card-label">
+                EMAIL
+            </span>
+
+            <span
+                class="contact-card-email"
+                id="contact-email"
+            >
+                 kristinatantsereva@yandex.ru
+            </span>
+
+        </div>
+
+        <button
+            class="contact-copy-button"
+            type="button"
+            id="copy-email-button"
+        >
+            КОПИРОВАТЬ
+            <span>↗</span>
+        </button>
+
+    </div>
+
+
+
+
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 КРИСТИНА
+        </p>
+
+        <p>
+            ДИЗАЙН × КОД × ИНТЕРАКТИВ
+        </p>
+
+        <a href="#home">
+            НАВЕРХ ↑
+        </a>
+
+    </footer>
+
+
+   <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+{
+    "header": {
+        "logo": "KOSMOS LIVE IT",
+        "tagline": "WEB ARCHITECT × AI ENGINEER × CYBER DEVELOPER"
+    },
+    "hero": {
+        "name": "KRISTINA", 
+        "title": "WEB ARCHITECT",
+        "description": "Building digital ecosystems for business at the intersection of design, code and AI",
+        "counter": "CODE. DESIGN. RESULTS.",
+        "cta": "START PROJECT"
+    },
+    "tech": {
+        "title": "TECH STACK",
+        "constructors": "CONSTRUCTORS", 
+        "coding": "CODING",
+        "ai": "AI TOOLS"
+    },
+    "services": {
+        "title": "SYSTEM MODULES",
+        "module1": {
+            "id": "MODULE L-01",
+            "title": "LANDING PAGE",
+            "feature1": "Tilda/Webflow/Wix development",
+            "feature2": "Responsive design", 
+            "feature3": "Basic SEO optimization",
+            "feature4": "Form and analytics integration"
+        },
+        "module2": {
+            "id": "MODULE D-02",
+            "title": "DESIGN & PROTOTYPE",
+            "feature1": "UI/UX design in Figma",
+            "feature2": "Interactive prototype",
+            "feature3": "Adaptive layout",
+            "feature4": "Guidelines and assets"
+        },
+        "module3": {
+            "id": "MODULE C-03",
+            "title": "CUSTOM DEVELOPMENT", 
+            "feature1": "HTML/CSS/JS development",
+            "feature2": "Cross-browser layout",
+            "feature3": "CSS animations and effects",
+            "feature4": "Performance optimization"
+        },
+        "module4": {
+            "id": "MODULE AI-04",
+            "title": "AI INTEGRATION",
+            "feature1": "AI chat bots for websites",
+            "feature2": "Content generation",
+            "feature3": "AI-based analytics", 
+            "feature4": "Smart forms"
+        }
+    },
+    "projects": {
+        "title": "TECHNICAL MISSIONS",
+        "mission1": {
+            "id": "MISSION L-01",
+            "title": "Landing for massage therapist",
+            "desc": "Full development on Tilda with adaptive design, booking forms and social media integration"
+        },
+        "mission2": {
+            "id": "MISSION R-02", 
+            "title": "Netflix clone on React",
+            "desc": "SPA application with API integration, recommendation system and adaptive interface"
+        },
+        "mission3": {
+            "id": "MISSION B-03",
+            "title": "Telegram bots",
+            "desc": "Development of AI bots on Java and JavaScript with neural network and database integration"
+        },
+        "mission4": {
+            "id": "MISSION AI-04",
+            "title": "Custom AI solutions", 
+            "desc": "Integration of neural networks into web interfaces, creation of smart assistants and analytical systems"
+        }
+    },
+    "contact": {
+        "title": "CYBER CONNECTION",
+        "cta": "SEND MESSAGE"
+    },
+    "footer": {
+        "copyright": "KOSMOS LIVE IT © 2024 | WEB ARCHITECTURE & AI SOLUTIONS",
+        "made": "Created with ⚡ in the digital universe"
+    }
+}
