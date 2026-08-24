@@ -793,68 +793,27 @@ skills.forEach(skill => {
 
         });
 
-
+    document.addEventListener("DOMContentLoaded",()=>{
+        
+    
     /* =========================================================
        10. MOBILE MENU
     ========================================================= */
-
-    const menuToggle =
-        document.querySelector(".menu-toggle");
-
-    const nav =
-        document.querySelector(".nav");
-
-
-    if (menuToggle && nav) {
-
-        menuToggle.addEventListener(
-            "click",
-            () => {
-
-                const isOpen =
-                    nav.classList.toggle("nav-open");
-
-                menuToggle.classList.toggle(
-                    "menu-open",
-                    isOpen
-                );
-
-                document.body.classList.toggle(
-                    "menu-is-open",
-                    isOpen
-                );
-
-            }
-        );
-
-
-        nav.querySelectorAll("a")
-            .forEach(link => {
-
-                link.addEventListener(
-                    "click",
-                    () => {
-
-                        nav.classList.remove(
-                            "nav-open"
-                        );
-
-                        menuToggle.classList.remove(
-                            "menu-open"
-                        );
-
-                        document.body.classList.remove(
-                            "menu-is-open"
-                        );
-
-                    }
-                );
-
-            });
-
-    }
-
-});
+const menuToggle = document.querySelector(".menu-toggle");  
+const nav = document.querySelector("#main-nav"); if (menuToggle && nav)  
+    { menuToggle.addEventListener("click", (event) =>  
+        { event.preventDefault(); event.stopPropagation();  
+            const isOpen = nav.classList.toggle("nav-open"); 
+             menuToggle.classList.toggle( "menu-open", isOpen );  
+             document.body.classList.toggle( "menu-is-open", isOpen );  
+             menuToggle.setAttribute( "aria-expanded", String(isOpen) ); });  
+             nav.querySelectorAll("a").forEach(link =>  
+                { link.addEventListener("click", () =>  
+                    { nav.classList.remove("nav-open");  
+                menuToggle.classList.remove( "menu-open" );  
+                document.body.classList.remove( "menu-is-open" );  
+    menuToggle.setAttribute( "aria-expanded", "false" ); }); }); } 
+    })
 /* =========================================================
    COPY EMAIL
 ========================================================= */
