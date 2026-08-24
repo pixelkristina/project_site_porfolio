@@ -793,7 +793,7 @@ skills.forEach(skill => {
 
         });
 
-    document.addEventListener("DOMContentLoaded",()=>{
+    
         
     
     /* =========================================================
@@ -897,4 +897,4 @@ if (copyEmailButton && contactEmail) {
 
 
 
-})
+
